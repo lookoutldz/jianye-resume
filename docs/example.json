@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "title": "林知夏的简历",
+  "profile": {
+    "name": "林知夏",
+    "role": "高级产品设计师",
+    "phone": "138 0013 8000",
+    "city": "上海",
+    "email": "zhixia.lin@example.com",
+    "website": "www.zhixia.design",
+    "photo": "/headshot.jpg",
+    "extra": []
+  },
+  "sections": [
+    {
+      "kind": "summary",
+      "title": "个人简介",
+      "text": "5 年互联网产品设计经验，专注于 B 端与 C 端产品的用户体验设计。擅长从用户研究中挖掘需求，通过数据驱动设计决策，兼顾用户体验与商业目标。",
+      "entries": [],
+      "hidden": false
+    },
+    {
+      "kind": "work",
+      "title": "工作经历",
+      "text": "",
+      "entries": [
+        {
+          "title": "字节跳动",
+          "role": "高级产品设计师",
+          "dates": "2022.07 — 至今",
+          "detail": "负责飞书协作工具的核心体验设计，主导文档编辑器与知识库的体验升级。\n搭建设计组件库与交互规范，覆盖 80+ 个核心组件，提升团队协作效率 30%。\n通过用户访谈与可用性测试，优化新用户引导流程，激活率提升 18%。"
+        },
+        {
+          "title": "小红书",
+          "role": "产品设计师",
+          "dates": "2020.07 — 2022.06",
+          "detail": "负责社区内容发布与创作者中心的交互和视觉设计，提升内容创作体验。\n主导笔记发布流程改版，简化图片编辑路径，发布完成率提升 15%。"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "kind": "project",
+      "title": "项目经历",
+      "text": "",
+      "entries": [
+        {
+          "title": "飞书知识库体验升级",
+          "role": "设计负责人",
+          "dates": "2023.03 — 2023.09",
+          "detail": "重构知识空间信息架构与导航系统，降低多层级文档的查找成本。\n联合产品与研发团队完成 3 轮方案验证，用户平均查找时长缩短 26%。"
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "kind": "education",
+      "title": "教育背景",
+      "text": "",
+      "entries": [
+        {
+          "title": "同济大学",
+          "role": "视觉传达设计 · 本科",
+          "dates": "2016.09 — 2020.06",
+          "detail": "",
+          "honors": [
+            "英语六级（CET-6）",
+            "校级优秀毕业生"
+          ]
+        }
+      ],
+      "hidden": false
+    },
+    {
+      "kind": "skills",
+      "title": "专业技能",
+      "text": "Figma、Sketch、Principle、用户研究、交互设计、设计系统",
+      "entries": [],
+      "hidden": false
+    }
+  ],
+  "style": {
+    "template": 0,
+    "font": 0,
+    "color": "#305fef",
+    "size": 16,
+    "leading": 1.75,
+    "gap": 27,
+    "margin": 52
+  }
+}
