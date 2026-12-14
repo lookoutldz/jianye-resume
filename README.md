@@ -32,6 +32,19 @@
 - `pnpm lint` 运行 Oxlint。
 - `pnpm build` 检查 TypeScript 并生成 dist 目录，可用 `pnpm preview` 本地预览。
 
+## Cloudflare 自动部署
+
+在 Workers Builds 中连接 GitHub 仓库，使用仓库根目录和以下命令。Node.js 版本由 `.node-version` 指定，pnpm 版本由 `package.json` 的 `packageManager` 指定。
+
+| 设置 | 值 |
+| --- | --- |
+| 生产分支 | `main` |
+| 构建命令 | `pnpm run build:ci` |
+| 生产部署命令 | `pnpm run deploy:production` |
+| 非生产分支预览命令 | `pnpm run deploy:preview` |
+
+构建依次运行代码检查、单元测试和生产打包。全部通过后才发布 `dist/`。生产域名为 `resume.lookoutldz.top`，预览地址与正式站点的浏览器草稿相互独立。自行部署时，请先在 `cloudflare.config.ts` 中修改 Worker 名称，并更换或移除自定义域名。
+
 ## 许可证
 
 本项目采用 [MIT 许可证](LICENSE)。

@@ -24,6 +24,7 @@ dist-ssr/
 !.env.example
 !.dev.vars.example
 .wrangler/
+.cloudflare/
 
 # Test output
 coverage/
