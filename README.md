@@ -2,6 +2,8 @@
 
 中文简历编辑器，使用 React、TypeScript 和 Vite。无需账号或后端服务。
 
+[在线使用简页](https://resume.lookoutldz.top/) · 草稿保存在当前浏览器中，换设备前请先导出 JSON 备份。
+
 ## 本地使用
 
 使用 Node.js 24 和 pnpm 12，先运行 `pnpm install --frozen-lockfile`，再运行 `pnpm dev`，打开终端显示的地址。
